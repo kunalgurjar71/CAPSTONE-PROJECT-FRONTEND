@@ -46,3 +46,5 @@ MandiLens implements **11 advanced features** (exceeding the required 5):
 
 ## 💡 Future ML Extension
 * **Price Prediction Model**: Integration with a Python/Flask microservice running an LSTM or ARIMA time-series forecasting model to predict prices 7 days into the future based on the historical modal prices collected.
+
+Live Demo: https://capstone-project-frontend-two.vercel.app/
